@@ -1,1 +1,31 @@
-{"background_color":"#FFFFFF","description":"A going-out guide for New South Wales: gigs, bars, restaurants, galleries, hikes, markets and more — for adults, every Friday and weekend.","display":"standalone","icons":[{"purpose":"any","sizes":"any","src":"icon.svg","type":"image/svg+xml"}],"lang":"en-AU","name":"The Sydney Adventure — what's on this weekend in NSW","scope":".","short_name":"Sydney Adventure","start_url":".","theme_color":"#FFFFFF"}
+{
+  "background_color": "#FFFFFF",
+  "description": "A going-out guide for New South Wales: gigs, bars, restaurants, galleries, hikes, markets and more \u2014 for adults, every Friday and weekend.",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "lang": "en-AU",
+  "name": "The Sydney Adventure \u2014 what's on this weekend in NSW",
+  "scope": ".",
+  "short_name": "Sydney Adventure",
+  "start_url": ".",
+  "theme_color": "#FFFFFF"
+}

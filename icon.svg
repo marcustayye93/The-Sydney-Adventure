@@ -1,4 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="8" fill="#0B2A4A"/>
-  <text x="32" y="43" font-family="Arial Narrow, Arial, sans-serif" font-weight="700" font-size="28" fill="#FFFFFF" text-anchor="middle" letter-spacing="1">SA</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#0A0A0A"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round">
+    <path d="M 150 380 C 150 310, 175 260, 225 225"/>
+    <path d="M 235 380 C 235 280, 265 200, 330 150"/>
+    <path d="M 320 380 C 320 320, 340 270, 385 240"/>
+  </g>
+  <line x1="110" y1="394" x2="402" y2="394" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="362" cy="104" r="13" fill="#7A1E1E"/>
 </svg>
