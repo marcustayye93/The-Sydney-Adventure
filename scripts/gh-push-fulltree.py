@@ -36,6 +36,7 @@ from __future__ import annotations
 import argparse
 import base64
 import json
+import os
 import subprocess
 import sys
 import urllib.error
@@ -49,6 +50,10 @@ API = f"https://api.github.com/repos/{REPO}"
 HOSTS = ("api.github.com",)
 WORK = "/home/hatch/workspace/the-sydney-adventure"
 WORKFLOW_PREFIX = ".github/workflows/"
+# Machine-local record of the last successful push. Lets the divergence
+# guard distinguish "local has new commits" (fine) from "remote was edited
+# independently" (refuse). Never pushed — see .gitignore.
+STATE_FILE = os.path.join(WORK, "scripts", ".gh-push-state.json")
 
 
 def api(method, path, payload=None):
@@ -73,19 +78,24 @@ def sh(*args):
                           cwd=WORK).stdout.strip()
 
 
-def local_tree():
-    """Return {path: (mode, sha)} for local HEAD (files only, no submodules)."""
-    out = sh("git", "ls-tree", "-r", "-z", "HEAD")
+def tree_of(commit_sha):
+    """Return {path: (mode, sha)} for a local commit (files only)."""
+    out = sh("git", "ls-tree", "-r", "-z", commit_sha)
     tree = {}
     for entry in out.split("\0"):
         if not entry:
             continue
         meta, _, path = entry.partition("\t")
         mode, typ, sha = meta.split()
-        if typ == "commit":  # submodule — refuse rather than push a gitlink
+        if typ == "commit":
             raise RuntimeError(f"refusing push: submodule at {path}")
         tree[path] = (mode, sha)
     return tree
+
+
+def local_tree():
+    """Return {path: (mode, sha)} for local HEAD (files only, no submodules)."""
+    return tree_of("HEAD")
 
 
 def local_blob_b64(path, sha):
@@ -125,17 +135,33 @@ def main():
         sys.exit(3)
 
     # 2. Remote tree; refuse on any remote-side divergence.
+    # The guard compares the remote tree against the local commit we last
+    # pushed (recorded in STATE_FILE), NOT against current HEAD — otherwise
+    # every new local commit would look like remote divergence.
     remote_sha, remote = remote_state()
     diverged = []
+    base_tree = None
+    if remote_sha:
+        try:
+            with open(STATE_FILE) as f:
+                state = json.load(f)
+            if state.get("remote_commit") == remote_sha:
+                base_tree = tree_of(state["local_head"])
+        except (OSError, ValueError, KeyError,
+                subprocess.CalledProcessError):
+            base_tree = None
+    compare_against = base_tree if base_tree is not None else local
     for path, (mode, sha) in remote.items():
         if path.startswith(WORKFLOW_PREFIX):
             continue  # workflow files are managed outside this pipeline
-        if path not in local or local[path][1] != sha:
+        if path not in compare_against or compare_against[path][1] != sha:
             diverged.append(path)
     if diverged:
-        print(f"REFUSED: {len(diverged)} remote path(s) changed since the local base "
-              f"commit (remote changed since checkout?). Examples: {diverged[:8]}",
-              file=sys.stderr)
+        hint = ("remote changed independently since the last push "
+                if base_tree is not None else
+                "remote changed since checkout?")
+        print(f"REFUSED: {len(diverged)} remote path(s) {hint} "
+              f"Examples: {diverged[:8]}", file=sys.stderr)
         sys.exit(4)
 
     # 3. Compute the change set.
@@ -209,11 +235,15 @@ def main():
     print(f"commit: {new_commit}", file=sys.stderr)
 
     # 6. Fast-forward the ref (create it if the repo was empty).
+    local_head = sh("git", "rev-parse", "HEAD")
     if remote_sha:
         api("PATCH", "/git/refs/heads/main", {"sha": new_commit})
     else:
         api("POST", "/git/refs", {"ref": "refs/heads/main", "sha": new_commit})
     print(f"PUSHED: {REPO}@main -> {new_commit[:7]}")
+    with open(STATE_FILE, "w") as f:
+        json.dump({"remote_commit": new_commit, "local_head": local_head}, f)
+    print(f"recorded push state for {local_head[:7]}", file=sys.stderr)
 
 
 if __name__ == "__main__":

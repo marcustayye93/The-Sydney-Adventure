@@ -5,3 +5,4 @@ __pycache__/
 # Local-only audit reports — never publish to the public repo
 AUDIT-*.md
 design-mockups/
+scripts/.gh-push-state.json
