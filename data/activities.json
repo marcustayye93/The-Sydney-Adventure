@@ -1,0 +1,1241 @@
+{
+  "activities": [
+    {
+      "id": "venue-maybe-sammy",
+      "name": "Maybe Sammy",
+      "description": "Cinema-themed cocktail bar in The Rocks serving theatrical cocktails.",
+      "suburb": "The Rocks",
+      "category": "food-drink",
+      "indoor": "indoor",
+      "price_aud": null,
+      "price_note": "See official site",
+      "duration": null,
+      "booking_url": "http://www.maybesammy.com/",
+      "booking_required": false,
+      "lat": -33.8617706,
+      "lng": 151.2069595,
+      "interests": [
+        "drinks",
+        "nightlife"
+      ],
+      "zone": "Sydney City & South",
+      "live": true,
+      "sample": false,
+      "image": null,
+      "holiday_only": false,
+      "date_start": null,
+      "date_end": null,
+      "time_note": null,
+      "source": {
+        "url": "https://www.maybesammy.com/",
+        "label": "maybesammy.com"
+      }
+    },
+    {
+      "id": "venue-sydney-opera-house",
+      "name": "Sydney Opera House",
+      "description": "Performing arts centre on Bennelong Point hosting opera, concerts, theatre and comedy across multiple halls.",
+      "suburb": "Sydney",
+      "category": "live",
+      "indoor": "indoor",
+      "price_aud": null,
+      "price_note": "See official site",
+      "duration": null,
+      "booking_url": "https://www.sydneyoperahouse.com/",
+      "booking_required": false,
+      "lat": -33.8567844,
+      "lng": 151.2152967,
+      "interests": [
+        "music",
+        "theatre"
+      ],
+      "zone": "Sydney City & South",
+      "live": true,
+      "sample": false,
+      "image": null,
+      "holiday_only": false,
+      "date_start": null,
+      "date_end": null,
+      "time_note": null,
+      "source": {
+        "url": "https://www.sydneyoperahouse.com/",
+        "label": "sydneyoperahouse.com"
+      }
+    },
+    {
+      "id": "venue-art-gallery-nsw",
+      "name": "Art Gallery of New South Wales",
+      "description": "Major public art museum in The Domain spanning Australian, Aboriginal, Asian and contemporary art across two buildings.",
+      "suburb": "Sydney",
+      "category": "arts-culture",
+      "indoor": "indoor",
+      "price_aud": 0,
+      "price_note": "Free general entry",
+      "duration": null,
+      "booking_url": "https://www.artgallery.nsw.gov.au/",
+      "booking_required": false,
+      "lat": -33.8688037,
+      "lng": 151.2174138,
+      "interests": [
+        "art",
+        "history"
+      ],
+      "zone": "Sydney City & South",
+      "live": true,
+      "sample": false,
+      "image": null,
+      "holiday_only": false,
+      "date_start": null,
+      "date_end": null,
+      "time_note": null,
+      "source": {
+        "url": "https://www.artgallery.nsw.gov.au/",
+        "label": "artgallery.nsw.gov.au"
+      }
+    },
+    {
+      "id": "venue-carriageworks-farmers-market",
+      "name": "Carriageworks Farmers' Market",
+      "description": "Saturday farmers' market in the Carriageworks precinct, Eveleigh, with NSW growers, artisan producers and ready-to-eat stalls.",
+      "suburb": "Eveleigh",
+      "category": "markets",
+      "indoor": "both",
+      "price_aud": null,
+      "price_note": "See official site",
+      "duration": null,
+      "booking_url": "http://carriageworks.com.au/events/carriageworks-farmers-market/",
+      "booking_required": false,
+      "lat": -33.8933386,
+      "lng": 151.1919461,
+      "interests": [
+        "markets",
+        "food"
+      ],
+      "zone": "Inner West",
+      "live": true,
+      "sample": false,
+      "image": null,
+      "holiday_only": false,
+      "date_start": null,
+      "date_end": null,
+      "time_note": null,
+      "source": {
+        "url": "https://carriageworks.com.au/events/carriageworks-farmers-market/",
+        "label": "carriageworks.com.au"
+      }
+    },
+    {
+      "id": "venue-mca",
+      "name": "Museum of Contemporary Art Australia",
+      "description": "Contemporary art museum at Circular Quay with rotating exhibitions and a rooftop cafe overlooking the harbour.",
+      "suburb": "The Rocks",
+      "category": "arts-culture",
+      "indoor": "indoor",
+      "price_aud": null,
+      "price_note": "See official site",
+      "duration": null,
+      "booking_url": "https://www.mca.com.au/",
+      "booking_required": false,
+      "lat": -33.8599358,
+      "lng": 151.2090295,
+      "interests": [
+        "art"
+      ],
+      "zone": "Sydney City & South",
+      "live": true,
+      "sample": false,
+      "image": null,
+      "holiday_only": false,
+      "date_start": null,
+      "date_end": null,
+      "time_note": null,
+      "source": {
+        "url": "https://www.mca.com.au/",
+        "label": "mca.com.au"
+      }
+    },
+    {
+      "id": "venue-icebergs-dining-room",
+      "name": "Icebergs Dining Room and Bar",
+      "description": "Italian fine-dining restaurant and bar above Bondi Beach with ocean views from the dining room and terrace.",
+      "suburb": "Bondi Beach",
+      "category": "food-drink",
+      "indoor": "both",
+      "price_aud": null,
+      "price_note": "See official site",
+      "duration": null,
+      "booking_url": "https://www.idrb.com/",
+      "booking_required": false,
+      "lat": -33.895022,
+      "lng": 151.274328,
+      "interests": [
+        "food",
+        "drinks"
+      ],
+      "zone": "Eastern Suburbs",
+      "live": true,
+      "sample": false,
+      "image": null,
+      "holiday_only": false,
+      "date_start": null,
+      "date_end": null,
+      "time_note": null,
+      "source": {
+        "url": "https://idrb.com/",
+        "label": "idrb.com"
+      }
+    },
+    {
+      "id": "venue-bondi-markets",
+      "name": "Bondi Markets",
+      "description": "Sunday market on Campbell Parade, Bondi Beach, with designer, vintage and artisan stalls; a farmers' market runs on Saturdays.",
+      "suburb": "Bondi Beach",
+      "category": "markets",
+      "indoor": "outdoor",
+      "price_aud": null,
+      "price_note": "See official site",
+      "duration": null,
+      "booking_url": "http://www.bondimarkets.com.au/",
+      "booking_required": false,
+      "lat": -33.8885128,
+      "lng": 151.2769894,
+      "interests": [
+        "markets"
+      ],
+      "zone": "Eastern Suburbs",
+      "live": true,
+      "sample": false,
+      "image": null,
+      "holiday_only": false,
+      "date_start": null,
+      "date_end": null,
+      "time_note": null,
+      "source": {
+        "url": "https://bondimarkets.com.au/",
+        "label": "bondimarkets.com.au"
+      }
+    },
+    {
+      "id": "venue-lets-go-surfing",
+      "name": "Let's Go Surfing",
+      "description": "Beginner surf lessons at Bondi Beach, with equipment included.",
+      "suburb": "North Bondi",
+      "category": "experiences",
+      "indoor": "outdoor",
+      "price_aud": null,
+      "price_note": "See official site",
+      "duration": null,
+      "booking_url": "https://letsgosurfing.com.au/",
+      "booking_required": false,
+      "lat": -33.8907193,
+      "lng": 151.2828726,
+      "interests": [
+        "adventure",
+        "beach"
+      ],
+      "zone": "Eastern Suburbs",
+      "live": true,
+      "sample": false,
+      "image": null,
+      "holiday_only": false,
+      "date_start": null,
+      "date_end": null,
+      "time_note": null,
+      "source": {
+        "url": "https://letsgosurfing.com.au/",
+        "label": "letsgosurfing.com.au"
+      }
+    },
+    {
+      "id": "venue-enmore-theatre",
+      "name": "Enmore Theatre",
+      "description": "Art-deco theatre in Newtown hosting concerts, comedy and touring acts.",
+      "suburb": "Newtown",
+      "category": "live",
+      "indoor": "indoor",
+      "price_aud": null,
+      "price_note": "See official site",
+      "duration": null,
+      "booking_url": "http://www.enmoretheatre.com.au/",
+      "booking_required": false,
+      "lat": -33.8989556,
+      "lng": 151.1741389,
+      "interests": [
+        "music",
+        "nightlife"
+      ],
+      "zone": "Inner West",
+      "live": true,
+      "sample": false,
+      "image": null,
+      "holiday_only": false,
+      "date_start": null,
+      "date_end": null,
+      "time_note": null,
+      "source": {
+        "url": "https://www.enmoretheatre.com.au/",
+        "label": "enmoretheatre.com.au"
+      }
+    },
+    {
+      "id": "venue-young-henrys",
+      "name": "Young Henrys",
+      "description": "Independent craft brewery and tasting bar in Newtown pouring its core range and rotating small-batch beers.",
+      "suburb": "Newtown",
+      "category": "food-drink",
+      "indoor": "indoor",
+      "price_aud": null,
+      "price_note": "See official site",
+      "duration": null,
+      "booking_url": "http://www.younghenrys.com/",
+      "booking_required": false,
+      "lat": -33.8981627,
+      "lng": 151.1743896,
+      "interests": [
+        "drinks",
+        "nightlife"
+      ],
+      "zone": "Inner West",
+      "live": true,
+      "sample": false,
+      "image": null,
+      "holiday_only": false,
+      "date_start": null,
+      "date_end": null,
+      "time_note": null,
+      "source": {
+        "url": "https://www.younghenrys.com/",
+        "label": "younghenrys.com"
+      }
+    },
+    {
+      "id": "venue-marrickville-organic-food-market",
+      "name": "Marrickville Organic Food Market",
+      "description": "Weekly open-air market at Addison Road, Marrickville, with organic and conventional produce, bread, cheese and hot food stalls.",
+      "suburb": "Marrickville",
+      "category": "markets",
+      "indoor": "outdoor",
+      "price_aud": null,
+      "price_note": "See official site",
+      "duration": null,
+      "booking_url": "http://www.organicfoodmarkets.com.au/",
+      "booking_required": false,
+      "lat": -33.9021618,
+      "lng": 151.1626115,
+      "interests": [
+        "markets",
+        "food"
+      ],
+      "zone": "Inner West",
+      "live": true,
+      "sample": false,
+      "image": null,
+      "holiday_only": false,
+      "date_start": null,
+      "date_end": null,
+      "time_note": null,
+      "source": {
+        "url": "https://www.organicfoodmarkets.com.au/",
+        "label": "organicfoodmarkets.com.au"
+      }
+    },
+    {
+      "id": "venue-cipher-room-newtown",
+      "name": "The Cipher Room",
+      "description": "Escape rooms on King Street, Newtown, with themed rooms for teams of friends or a date-night challenge.",
+      "suburb": "Newtown",
+      "category": "experiences",
+      "indoor": "indoor",
+      "price_aud": null,
+      "price_note": "See official site",
+      "duration": null,
+      "booking_url": "http://www.cipherroom.com.au/",
+      "booking_required": false,
+      "lat": -33.905384,
+      "lng": 151.181112,
+      "interests": [
+        "adventure",
+        "nightlife"
+      ],
+      "zone": "Inner West",
+      "live": true,
+      "sample": false,
+      "image": null,
+      "holiday_only": false,
+      "date_start": null,
+      "date_end": null,
+      "time_note": null,
+      "source": {
+        "url": "https://www.cipherroom.com.au/",
+        "label": "cipherroom.com.au"
+      }
+    },
+    {
+      "id": "venue-the-concourse-chatswood",
+      "name": "The Concourse",
+      "description": "Performing arts and cultural centre in Chatswood with a concert hall and theatres hosting music, comedy and stage shows.",
+      "suburb": "Chatswood",
+      "category": "live",
+      "indoor": "indoor",
+      "price_aud": null,
+      "price_note": "See official site",
+      "duration": null,
+      "booking_url": "http://theconcourse.com.au/",
+      "booking_required": false,
+      "lat": -33.7957977,
+      "lng": 151.1834611,
+      "interests": [
+        "music",
+        "theatre"
+      ],
+      "zone": "North Shore & Northern Beaches",
+      "live": true,
+      "sample": false,
+      "image": null,
+      "holiday_only": false,
+      "date_start": null,
+      "date_end": null,
+      "time_note": null,
+      "source": {
+        "url": "http://www.theconcourse.com.au/",
+        "label": "theconcourse.com.au"
+      }
+    },
+    {
+      "id": "venue-ripples-chowder-bay",
+      "name": "Ripples Chowder Bay",
+      "description": "Waterfront restaurant at Chowder Bay, Mosman, serving modern Australian dining with harbour views from the terrace.",
+      "suburb": "Mosman",
+      "category": "food-drink",
+      "indoor": "both",
+      "price_aud": null,
+      "price_note": "See official site",
+      "duration": null,
+      "booking_url": "https://srghospitality.com.au/venue/ripples-chowder-bay/",
+      "booking_required": false,
+      "lat": -33.8390882,
+      "lng": 151.2551238,
+      "interests": [
+        "food",
+        "drinks"
+      ],
+      "zone": "Eastern Suburbs",
+      "live": true,
+      "sample": false,
+      "image": null,
+      "holiday_only": false,
+      "date_start": null,
+      "date_end": null,
+      "time_note": null,
+      "source": {
+        "url": "https://srghospitality.com.au/venue/ripples-chowder-bay/",
+        "label": "srghospitality.com.au"
+      }
+    },
+    {
+      "id": "venue-nomad-brewing",
+      "name": "Nomad Brewing Co",
+      "description": "Independent craft brewery and taproom in Brookvale pouring core and experimental brews on site.",
+      "suburb": "Brookvale",
+      "category": "food-drink",
+      "indoor": "indoor",
+      "price_aud": null,
+      "price_note": "See official site",
+      "duration": null,
+      "booking_url": "http://www.nomadbrewingco.com.au/",
+      "booking_required": false,
+      "lat": -33.7638134,
+      "lng": 151.27241,
+      "interests": [
+        "drinks",
+        "nightlife"
+      ],
+      "zone": "North Shore & Northern Beaches",
+      "live": true,
+      "sample": false,
+      "image": null,
+      "holiday_only": false,
+      "date_start": null,
+      "date_end": null,
+      "time_note": null,
+      "source": {
+        "url": "https://www.nomadbrewingco.com.au/",
+        "label": "nomadbrewingco.com.au"
+      }
+    },
+    {
+      "id": "venue-manly-art-gallery",
+      "name": "Manly Art Gallery & Museum",
+      "description": "Regional gallery at Manly Cove with Australian art, ceramics and beach-culture collections.",
+      "suburb": "Manly",
+      "category": "arts-culture",
+      "indoor": "indoor",
+      "price_aud": null,
+      "price_note": "See official site",
+      "duration": null,
+      "booking_url": "https://www.northernbeaches.nsw.gov.au/things-to-do/arts-and-culture/manly-art-gallery-museum",
+      "booking_required": false,
+      "lat": -33.7984872,
+      "lng": 151.2813012,
+      "interests": [
+        "art",
+        "history"
+      ],
+      "zone": "North Shore & Northern Beaches",
+      "live": true,
+      "sample": false,
+      "image": null,
+      "holiday_only": false,
+      "date_start": null,
+      "date_end": null,
+      "time_note": null,
+      "source": {
+        "url": "https://www.northernbeaches.nsw.gov.au/things-to-do/arts-and-culture/manly-art-gallery-museum",
+        "label": "northernbeaches.nsw.gov.au"
+      }
+    },
+    {
+      "id": "venue-the-fiddler",
+      "name": "The Fiddler",
+      "description": "Large Irish-style pub in Rouse Hill with bars, a beer garden and regular live entertainment.",
+      "suburb": "Rouse Hill",
+      "category": "food-drink",
+      "indoor": "both",
+      "price_aud": null,
+      "price_note": "See official site",
+      "duration": null,
+      "booking_url": "https://www.thefiddler.com.au/",
+      "booking_required": false,
+      "lat": -33.6864626,
+      "lng": 150.9199794,
+      "interests": [
+        "drinks",
+        "food"
+      ],
+      "zone": "Parramatta & the Hills",
+      "live": true,
+      "sample": false,
+      "image": null,
+      "holiday_only": false,
+      "date_start": null,
+      "date_end": null,
+      "time_note": null,
+      "source": {
+        "url": "https://www.thefiddler.com.au/",
+        "label": "thefiddler.com.au"
+      }
+    },
+    {
+      "id": "venue-riverside-theatres",
+      "name": "Riverside Theatres",
+      "description": "Parramatta's performing arts centre on the riverbank hosting theatre, dance, comedy and live music.",
+      "suburb": "Parramatta",
+      "category": "live",
+      "indoor": "indoor",
+      "price_aud": null,
+      "price_note": "See official site",
+      "duration": null,
+      "booking_url": "http://www.riversideparramatta.com.au/",
+      "booking_required": false,
+      "lat": -33.8101697,
+      "lng": 151.004209,
+      "interests": [
+        "theatre",
+        "music"
+      ],
+      "zone": "Parramatta & the Hills",
+      "live": true,
+      "sample": false,
+      "image": null,
+      "holiday_only": false,
+      "date_start": null,
+      "date_end": null,
+      "time_note": null,
+      "source": {
+        "url": "https://riversideparramatta.com.au/",
+        "label": "riversideparramatta.com.au"
+      }
+    },
+    {
+      "id": "venue-archie-rose",
+      "name": "Archie Rose Distilling Co.",
+      "description": "Distillery in Rosebery offering gin tastings, cocktail classes and blending experiences at its Bar & Cellar Door.",
+      "suburb": "Rosebery",
+      "category": "experiences",
+      "indoor": "indoor",
+      "price_aud": null,
+      "price_note": "See official site",
+      "duration": null,
+      "booking_url": "https://archierose.com.au/",
+      "booking_required": false,
+      "lat": -33.9171674,
+      "lng": 151.2026512,
+      "interests": [
+        "drinks",
+        "classes"
+      ],
+      "zone": "Sydney City & South",
+      "live": true,
+      "sample": false,
+      "image": null,
+      "holiday_only": false,
+      "date_start": null,
+      "date_end": null,
+      "time_note": null,
+      "source": {
+        "url": "https://archierose.com.au/",
+        "label": "archierose.com.au"
+      }
+    },
+    {
+      "id": "venue-hazelhurst-arts-centre",
+      "name": "Hazelhurst Arts Centre",
+      "description": "Regional gallery and arts centre in Gymea with rotating exhibitions, gardens, a theatrette and a cafe.",
+      "suburb": "Gymea",
+      "category": "arts-culture",
+      "indoor": "both",
+      "price_aud": null,
+      "price_note": "See official site",
+      "duration": null,
+      "booking_url": "http://www.hazelhurst.com.au/",
+      "booking_required": false,
+      "lat": -34.033228,
+      "lng": 151.0827566,
+      "interests": [
+        "art"
+      ],
+      "zone": "Sydney City & South",
+      "live": true,
+      "sample": false,
+      "image": null,
+      "holiday_only": false,
+      "date_start": null,
+      "date_end": null,
+      "time_note": null,
+      "source": {
+        "url": "https://www.hazelhurst.com.au/",
+        "label": "hazelhurst.com.au"
+      }
+    },
+    {
+      "booking_required": false,
+      "booking_url": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/echo-point-lookout",
+      "category": "outdoors",
+      "date_end": null,
+      "date_start": null,
+      "description": "One of the Blue Mountains' most famous lookouts, with sweeping views over the Jamison Valley and the Three Sisters.",
+      "duration": null,
+      "holiday_only": false,
+      "id": "venue-echo-point",
+      "image": null,
+      "indoor": "outdoor",
+      "interests": [
+        "hiking",
+        "adventure"
+      ],
+      "lat": -33.7325833,
+      "live": true,
+      "lng": 150.3120446,
+      "name": "Echo Point Lookout",
+      "price_aud": 0,
+      "price_note": "Free entry",
+      "sample": false,
+      "source": {
+        "label": "NSW Government",
+        "url": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/echo-point-lookout"
+      },
+      "suburb": "Katoomba",
+      "time_note": null,
+      "zone": "Blue Mountains"
+    },
+    {
+      "booking_required": false,
+      "booking_url": "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/wentworth-falls-track",
+      "category": "outdoors",
+      "date_end": null,
+      "date_start": null,
+      "description": "The Wentworth Falls walking track is a 1.4 km return, 45 min to 1 hr walk leading to lookouts and the top of the falls in Blue Mountains National Park.",
+      "duration": "45min - 1hr",
+      "holiday_only": false,
+      "id": "venue-wentworth-falls",
+      "image": null,
+      "indoor": "outdoor",
+      "interests": [
+        "hiking"
+      ],
+      "lat": -33.7271251,
+      "live": true,
+      "lng": 150.3739537,
+      "name": "Wentworth Falls",
+      "price_aud": null,
+      "price_note": "See official site",
+      "sample": false,
+      "source": {
+        "label": "NSW National Parks and Wildlife Service",
+        "url": "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/wentworth-falls-track"
+      },
+      "suburb": "Wentworth Falls",
+      "time_note": null,
+      "zone": "Blue Mountains"
+    },
+    {
+      "booking_required": false,
+      "booking_url": "https://www.nationalparks.nsw.gov.au/things-to-do/lookouts/govetts-leap-lookout",
+      "category": "outdoors",
+      "date_end": null,
+      "date_start": null,
+      "description": "Dramatic lookout over the Grose Valley's sandstone escarpments and waterfalls in Blue Mountains National Park.",
+      "duration": null,
+      "holiday_only": false,
+      "id": "venue-govetts-leap",
+      "image": null,
+      "indoor": "outdoor",
+      "interests": [
+        "hiking"
+      ],
+      "lat": -33.628006,
+      "live": true,
+      "lng": 150.3115081,
+      "name": "Govetts Leap lookout",
+      "price_aud": null,
+      "price_note": "See official site",
+      "sample": false,
+      "source": {
+        "label": "NSW National Parks and Wildlife Service",
+        "url": "https://www.nationalparks.nsw.gov.au/things-to-do/lookouts/govetts-leap-lookout"
+      },
+      "suburb": "Blackheath",
+      "time_note": null,
+      "zone": "Blue Mountains"
+    },
+    {
+      "booking_required": false,
+      "booking_url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/bouddi-national-park/learn-more",
+      "category": "outdoors",
+      "date_end": null,
+      "date_start": null,
+      "description": "Sheltered beach in Bouddi National Park, reached on the coastal walk with ocean views and picnic spots.",
+      "duration": null,
+      "holiday_only": false,
+      "id": "venue-maitland-bay",
+      "image": null,
+      "indoor": "outdoor",
+      "interests": [
+        "beach",
+        "hiking"
+      ],
+      "lat": -33.5228247,
+      "live": true,
+      "lng": 151.393001,
+      "name": "Maitland Bay",
+      "price_aud": null,
+      "price_note": "See official site",
+      "sample": false,
+      "source": {
+        "label": "NSW National Parks and Wildlife Service",
+        "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/bouddi-national-park/learn-more"
+      },
+      "suburb": "Bouddi",
+      "time_note": null,
+      "zone": "Central Coast"
+    },
+    {
+      "booking_required": false,
+      "booking_url": "https://www.nationalparks.nsw.gov.au/things-to-do/historic-buildings-places/cape-byron-lighthouse",
+      "category": "outdoors",
+      "date_end": null,
+      "date_start": null,
+      "description": "Historic lighthouse at Australia's most easterly point, with a maritime museum and views over the ocean and hinterland.",
+      "duration": null,
+      "holiday_only": false,
+      "id": "venue-cape-byron-lighthouse",
+      "image": null,
+      "indoor": "outdoor",
+      "interests": [
+        "history",
+        "hiking"
+      ],
+      "lat": -28.638465,
+      "live": true,
+      "lng": 153.6362461,
+      "name": "Cape Byron Lighthouse",
+      "price_aud": null,
+      "price_note": "See official site",
+      "sample": false,
+      "source": {
+        "label": "NSW National Parks and Wildlife Service",
+        "url": "https://www.nationalparks.nsw.gov.au/things-to-do/historic-buildings-places/cape-byron-lighthouse"
+      },
+      "suburb": "Byron Bay",
+      "time_note": null,
+      "zone": "North Coast & Byron"
+    },
+    {
+      "booking_required": false,
+      "booking_url": "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/mount-kosciuszko-summit-walk",
+      "category": "outdoors",
+      "date_end": null,
+      "date_start": null,
+      "description": "An 18.6 km return, 6 to 8 hr, Grade 3 walk from Charlotte Pass to the summit of mainland Australia's highest peak.",
+      "duration": "6 - 8hrs",
+      "holiday_only": false,
+      "id": "venue-kosciuszko-summit-walk",
+      "image": null,
+      "indoor": "outdoor",
+      "interests": [
+        "hiking",
+        "adventure"
+      ],
+      "lat": -36.4318585,
+      "live": true,
+      "lng": 148.32865,
+      "name": "Mount Kosciuszko Summit walk",
+      "price_aud": null,
+      "price_note": "See official site",
+      "sample": false,
+      "source": {
+        "label": "NSW National Parks and Wildlife Service",
+        "url": "https://www.nationalparks.nsw.gov.au/things-to-do/walking-tracks/mount-kosciuszko-summit-walk"
+      },
+      "suburb": "Charlotte Pass",
+      "time_note": null,
+      "zone": "Snowy, High Country & Outback"
+    },
+    {
+      "booking_required": false,
+      "booking_url": "https://www.nationalparks.nsw.gov.au/things-to-do/lookouts/charlotte-pass-lookout",
+      "category": "outdoors",
+      "date_end": null,
+      "date_start": null,
+      "description": "Easily accessed lookout with views across the Snowy Mountains and Mount Kosciuszko, with a step-free access ramp.",
+      "duration": null,
+      "holiday_only": false,
+      "id": "venue-charlotte-pass-lookout",
+      "image": null,
+      "indoor": "outdoor",
+      "interests": [
+        "hiking"
+      ],
+      "lat": -36.4313301,
+      "live": true,
+      "lng": 148.3286351,
+      "name": "Charlotte Pass lookout",
+      "price_aud": null,
+      "price_note": "See official site",
+      "sample": false,
+      "source": {
+        "label": "NSW National Parks and Wildlife Service",
+        "url": "https://www.nationalparks.nsw.gov.au/things-to-do/lookouts/charlotte-pass-lookout"
+      },
+      "suburb": "Charlotte Pass",
+      "time_note": null,
+      "zone": "Snowy, High Country & Outback"
+    },
+    {
+      "booking_required": false,
+      "booking_url": "https://www.centralcoast.nsw.gov.au/recreation/leisure/grant-mcbride-baths",
+      "category": "water",
+      "date_end": null,
+      "date_start": null,
+      "description": "Free ocean baths at The Entrance with a 50 m pool, a 22 m lap pool and a children's wading pool, open year-round subject to maintenance.",
+      "duration": null,
+      "holiday_only": false,
+      "id": "venue-grant-mcbride-baths",
+      "image": null,
+      "indoor": "outdoor",
+      "interests": [
+        "beach"
+      ],
+      "lat": -33.3500117,
+      "live": true,
+      "lng": 151.5032419,
+      "name": "Grant McBride Baths",
+      "price_aud": 0,
+      "price_note": "Free entry",
+      "sample": false,
+      "source": {
+        "label": "Central Coast Council",
+        "url": "https://www.centralcoast.nsw.gov.au/recreation/leisure/grant-mcbride-baths"
+      },
+      "suburb": "The Entrance",
+      "time_note": null,
+      "zone": "Central Coast"
+    },
+    {
+      "booking_required": false,
+      "booking_url": "http://www.visitnsw.com/articles/byron-bay-region-beaches",
+      "category": "water",
+      "date_end": null,
+      "date_start": null,
+      "description": "Right-hand point break between Clarkes Beach and Wategos, famous for long rides; also a small north-facing beach.",
+      "duration": null,
+      "holiday_only": false,
+      "id": "venue-the-pass",
+      "image": null,
+      "indoor": "outdoor",
+      "interests": [
+        "beach"
+      ],
+      "lat": -28.6371805,
+      "live": true,
+      "lng": 153.6282804,
+      "name": "The Pass",
+      "price_aud": null,
+      "price_note": "See official site",
+      "sample": false,
+      "source": {
+        "label": "Visit NSW",
+        "url": "http://www.visitnsw.com/articles/byron-bay-region-beaches"
+      },
+      "suburb": "Byron Bay",
+      "time_note": null,
+      "zone": "North Coast & Byron"
+    },
+    {
+      "booking_required": false,
+      "booking_url": "https://www.visitnsw.com/destinations/south-coast/jervis-bay-and-shoalhaven/hyams-beach/attractions/hyams-beach",
+      "category": "water",
+      "date_end": null,
+      "date_start": null,
+      "description": "Long white-sand beach at Jervis Bay for swimming, snorkelling and beach walks. The beach is unpatrolled.",
+      "duration": null,
+      "holiday_only": false,
+      "id": "venue-hyams-beach",
+      "image": null,
+      "indoor": "outdoor",
+      "interests": [
+        "beach"
+      ],
+      "lat": -35.1017041,
+      "live": true,
+      "lng": 150.6922288,
+      "name": "Hyams Beach",
+      "price_aud": null,
+      "price_note": "See official site",
+      "sample": false,
+      "source": {
+        "label": "Visit NSW",
+        "url": "https://www.visitnsw.com/destinations/south-coast/jervis-bay-and-shoalhaven/hyams-beach/attractions/hyams-beach"
+      },
+      "suburb": "Hyams Beach",
+      "time_note": null,
+      "zone": "Illawarra & South Coast"
+    },
+    {
+      "booking_required": false,
+      "booking_url": "https://www.nationalparks.nsw.gov.au/things-to-do/picnic-areas/greenfield-beach-picnic-area/map",
+      "category": "water",
+      "date_end": null,
+      "date_start": null,
+      "description": "Picnic area and beach in Jervis Bay National Park with barbecue facilities, swimming and snorkelling, and access to the White Sands walk.",
+      "duration": null,
+      "holiday_only": false,
+      "id": "venue-greenfield-beach",
+      "image": null,
+      "indoor": "outdoor",
+      "interests": [
+        "beach"
+      ],
+      "lat": -35.08811,
+      "live": true,
+      "lng": 150.6918456,
+      "name": "Greenfield Beach",
+      "price_aud": null,
+      "price_note": "See official site",
+      "sample": false,
+      "source": {
+        "label": "NSW National Parks and Wildlife Service",
+        "url": "https://www.nationalparks.nsw.gov.au/things-to-do/picnic-areas/greenfield-beach-picnic-area/map"
+      },
+      "suburb": "Jervis Bay",
+      "time_note": null,
+      "zone": "Illawarra & South Coast"
+    },
+    {
+      "booking_required": false,
+      "booking_url": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/sea-cliff-bridge",
+      "category": "outdoors",
+      "date_end": null,
+      "date_start": null,
+      "description": "A 665 m scenic coastal bridge and viewing platform connecting Coalcliff and Clifton, with free entry.",
+      "duration": null,
+      "holiday_only": false,
+      "id": "venue-sea-cliff-bridge",
+      "image": null,
+      "indoor": "outdoor",
+      "interests": [
+        "hiking"
+      ],
+      "lat": -34.2544902,
+      "live": true,
+      "lng": 150.9733285,
+      "name": "Sea Cliff Bridge",
+      "price_aud": 0,
+      "price_note": "Free entry",
+      "sample": false,
+      "source": {
+        "label": "NSW Government",
+        "url": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/sea-cliff-bridge"
+      },
+      "suburb": "Clifton",
+      "time_note": null,
+      "zone": "Illawarra & South Coast"
+    },
+    {
+      "booking_required": false,
+      "booking_url": "https://www.tyrrells.com.au/visit-us",
+      "category": "food-drink",
+      "date_end": null,
+      "date_start": null,
+      "description": "Historic Hunter Valley winery with guided cellar-door tastings, including the Tyrrell's Experience from $15 per person.",
+      "duration": "1 hour",
+      "holiday_only": false,
+      "id": "venue-tyrrells",
+      "image": null,
+      "indoor": "indoor",
+      "interests": [
+        "drinks"
+      ],
+      "lat": -32.7691856,
+      "live": true,
+      "lng": 151.2737075,
+      "name": "Tyrrell's Wines",
+      "price_aud": 15,
+      "price_note": "Tyrrell's Experience from $15 per person",
+      "sample": false,
+      "source": {
+        "label": "Tyrrell's Wines",
+        "url": "https://www.tyrrells.com.au/visit-us"
+      },
+      "suburb": "Pokolbin",
+      "time_note": null,
+      "zone": "Hunter & Newcastle"
+    },
+    {
+      "booking_required": false,
+      "booking_url": "https://foghornbrewery.com.au/our-story/",
+      "category": "food-drink",
+      "date_end": null,
+      "date_start": null,
+      "description": "Newcastle's first modern craft brewery, opened in 2015 in a King Street art deco warehouse, pouring beer from tank to glass at its bar and restaurant.",
+      "duration": null,
+      "holiday_only": false,
+      "id": "venue-foghorn-brewery",
+      "image": null,
+      "indoor": "indoor",
+      "interests": [
+        "drinks"
+      ],
+      "lat": -32.9273372,
+      "live": true,
+      "lng": 151.7751895,
+      "name": "FogHorn Brewery",
+      "price_aud": null,
+      "price_note": "See official site",
+      "sample": false,
+      "source": {
+        "label": "FogHorn Brewery",
+        "url": "https://foghornbrewery.com.au/our-story/"
+      },
+      "suburb": "Newcastle",
+      "time_note": null,
+      "zone": "Hunter & Newcastle"
+    },
+    {
+      "booking_required": false,
+      "booking_url": "https://stoneandwood.com.au/pages/byron-bay",
+      "category": "food-drink",
+      "date_end": null,
+      "date_start": null,
+      "description": "Working brewery with bar, beer garden and canteen, running brewery tours and guided tastings in Byron Bay.",
+      "duration": null,
+      "holiday_only": false,
+      "id": "venue-stone-and-wood-byron",
+      "image": null,
+      "indoor": "both",
+      "interests": [
+        "drinks"
+      ],
+      "lat": -28.6371693,
+      "live": true,
+      "lng": 153.5807582,
+      "name": "Stone & Wood Brewery, Byron Bay",
+      "price_aud": null,
+      "price_note": "See official site",
+      "sample": false,
+      "source": {
+        "label": "Stone & Wood",
+        "url": "https://stoneandwood.com.au/pages/byron-bay"
+      },
+      "suburb": "Byron Bay",
+      "time_note": null,
+      "zone": "North Coast & Byron"
+    },
+    {
+      "booking_required": true,
+      "booking_url": "https://civictheatrenewcastle.com.au/home/",
+      "category": "live",
+      "date_end": null,
+      "date_start": null,
+      "description": "Historic Newcastle theatre hosting concerts, comedy, musicals and dance, with an active 2026 season.",
+      "duration": null,
+      "holiday_only": false,
+      "id": "venue-civic-theatre-newcastle",
+      "image": null,
+      "indoor": "indoor",
+      "interests": [
+        "music",
+        "theatre"
+      ],
+      "lat": -32.9272214,
+      "live": true,
+      "lng": 151.7723579,
+      "name": "Civic Theatre Newcastle",
+      "price_aud": null,
+      "price_note": "See official site",
+      "sample": false,
+      "source": {
+        "label": "Civic Theatre Newcastle",
+        "url": "https://civictheatrenewcastle.com.au/home/"
+      },
+      "suburb": "Newcastle",
+      "time_note": null,
+      "zone": "Hunter & Newcastle"
+    },
+    {
+      "booking_required": true,
+      "booking_url": "https://www.anitastheatre.com.au/100-years",
+      "category": "live",
+      "date_end": null,
+      "date_start": null,
+      "description": "Heritage live-performance venue in Thirroul hosting concerts, comedy and theatre; it celebrated its centenary in 2025.",
+      "duration": null,
+      "holiday_only": false,
+      "id": "venue-anitas-theatre",
+      "image": null,
+      "indoor": "indoor",
+      "interests": [
+        "music",
+        "comedy"
+      ],
+      "lat": -34.3148457,
+      "live": true,
+      "lng": 150.9230079,
+      "name": "Anita's Theatre",
+      "price_aud": null,
+      "price_note": "See official site",
+      "sample": false,
+      "source": {
+        "label": "Anita's Theatre",
+        "url": "https://www.anitastheatre.com.au/100-years"
+      },
+      "suburb": "Thirroul",
+      "time_note": null,
+      "zone": "Illawarra & South Coast"
+    },
+    {
+      "booking_required": false,
+      "booking_url": "https://newcastleartgallery.nsw.gov.au/news/date-announced-to-celebrate-landmark-reopening-of-gallery",
+      "category": "arts-culture",
+      "date_end": null,
+      "date_start": null,
+      "description": "Newcastle's public art gallery, reopened in full in February 2026 after a major redevelopment that expanded it to 13 gallery spaces.",
+      "duration": null,
+      "holiday_only": false,
+      "id": "venue-newcastle-art-gallery",
+      "image": null,
+      "indoor": "indoor",
+      "interests": [
+        "art"
+      ],
+      "lat": -32.9293093,
+      "live": true,
+      "lng": 151.7731011,
+      "name": "Newcastle Art Gallery",
+      "price_aud": null,
+      "price_note": "See official site",
+      "sample": false,
+      "source": {
+        "label": "Newcastle Art Gallery",
+        "url": "https://newcastleartgallery.nsw.gov.au/news/date-announced-to-celebrate-landmark-reopening-of-gallery"
+      },
+      "suburb": "Newcastle",
+      "time_note": null,
+      "zone": "Hunter & Newcastle"
+    },
+    {
+      "booking_required": false,
+      "booking_url": "https://www.visitnsw.com/destinations/outback-nsw/broken-hill-area/broken-hill/attractions/the-living-desert-and-sculptures",
+      "category": "arts-culture",
+      "date_end": null,
+      "date_start": null,
+      "description": "Twelve sandstone sculptures crowning Sundown Hill in the Living Desert State Park near Broken Hill, with outback walking trails and a flora and fauna sanctuary.",
+      "duration": null,
+      "holiday_only": false,
+      "id": "venue-living-desert-sculptures",
+      "image": null,
+      "indoor": "outdoor",
+      "interests": [
+        "art",
+        "hiking"
+      ],
+      "lat": -31.8993295,
+      "live": true,
+      "lng": 141.4499729,
+      "name": "Living Desert Sculptures",
+      "price_aud": 10,
+      "price_note": "Living Desert State Park entry: $10 adult, $7 concession, $25 family (official tourism site)",
+      "sample": false,
+      "source": {
+        "label": "Visit NSW",
+        "url": "https://www.visitnsw.com/destinations/outback-nsw/broken-hill-area/broken-hill/attractions/the-living-desert-and-sculptures"
+      },
+      "suburb": "Broken Hill",
+      "time_note": null,
+      "zone": "Snowy, High Country & Outback"
+    },
+    {
+      "booking_required": false,
+      "booking_url": "https://www.byron.nsw.gov.au/Recreation-Culture/Events-Venues/Whats-On/Byron-Community-Market",
+      "category": "markets",
+      "date_end": null,
+      "date_start": null,
+      "description": "Byron's big monthly market with over 300 stalls of local art, craft, food and live music.",
+      "duration": null,
+      "holiday_only": false,
+      "id": "venue-byron-community-market",
+      "image": null,
+      "indoor": "outdoor",
+      "interests": [
+        "markets",
+        "food"
+      ],
+      "lat": -28.6422055,
+      "live": true,
+      "lng": 153.6162646,
+      "name": "Byron Community Market",
+      "price_aud": 0,
+      "price_note": "Free entry",
+      "sample": false,
+      "source": {
+        "label": "Byron Shire Council",
+        "url": "https://www.byron.nsw.gov.au/Recreation-Culture/Events-Venues/Whats-On/Byron-Community-Market"
+      },
+      "suburb": "Byron Bay",
+      "time_note": "First Sunday of the month, 8am to 2pm; currently at Main Beach Foreshore - check the council page for updates",
+      "zone": "North Coast & Byron"
+    }
+  ],
+  "meta": {
+    "activity_count": 40,
+    "live_count": 40,
+    "sample_count": 0,
+    "generated": "2026-09-12T03:44:12+10:00",
+    "timezone": "Australia/Sydney",
+    "sources": [
+      "Google Places verification (businessStatus OPERATIONAL)",
+      "official venue / NPWS / council / tourism pages"
+    ],
+    "note": "40 Google-verified seed records. live:true = recommendable; live:false renders a 'Sample listing' badge and is excluded from recommendations. Postal code is never stored; distances computed in-browser from session-only input."
+  }
+}

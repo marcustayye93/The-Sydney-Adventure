@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Sydney Adventure — what's on this weekend in NSW</title>
+<meta name="description" content="A going-out guide for New South Wales: gigs, bars, restaurants, galleries, hikes, markets and more — for adults, every Friday and weekend.">
+<meta name="theme-color" content="#ffffff">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="topbar" id="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">SA</span>
+      <h1 class="brand-title">The<br>Sydney<br>Adventure</h1>
+    </div>
+    <div class="topbar-actions">
+      <button class="icon-btn" id="search-btn" aria-label="Search" data-action="focus-search">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><line x1="16.5" y1="16.5" x2="21" y2="21" stroke="currentColor" stroke-width="2"/></svg>
+      </button>
+      <button class="icon-btn" id="settings-btn" aria-label="Settings" data-action="open-settings">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="weekend-banner" id="weekend-banner" hidden>
+    <span id="weekend-banner-text"></span>
+  </div>
+  <nav class="tabs" aria-label="Sections">
+    <button class="tab" data-tab="find" data-action="tab" aria-pressed="true">Find</button>
+    <button class="tab" data-tab="saved" data-action="tab" aria-pressed="false">Saved <span class="pill" id="saved-count" hidden></span></button>
+    <button class="tab" data-tab="plan" data-action="tab" aria-pressed="false">Plan</button>
+  </nav>
+</header>
+
+<main class="wrap">
+
+  <!-- ============ FIND ============ -->
+  <section id="view-find" aria-label="Find things to do">
+    <p class="kicker">Adults only<span class="dot">•</span>18+</p>
+    <p class="dek">This weekend<br>in New South<br>Wales</p>
+    <hr class="dek-rule" aria-hidden="true">
+    <hr class="dek-rule" aria-hidden="true">
+
+    <div class="filter-bar" id="filter-bar">
+      <label class="visually-hidden" for="search-input">Search</label>
+      <input class="text-input" id="search-input" type="search" placeholder="Search venues, gigs, suburbs…" autocomplete="off">
+
+      <div class="filter-row">
+        <label class="visually-hidden" for="postcode-input">Postcode</label>
+        <input class="text-input postcode" id="postcode-input" type="text" inputmode="numeric" maxlength="4" placeholder="Postcode" autocomplete="off">
+        <label class="visually-hidden" for="travel-select">Travel time</label>
+        <select class="select" id="travel-select">
+          <option value="any">Any distance</option>
+          <option value="15">Under 15 min</option>
+          <option value="30">Under 30 min</option>
+          <option value="60">Under 1 hour</option>
+          <option value="120">Under 2 hours</option>
+        </select>
+        <label class="visually-hidden" for="sort-select">Sort</label>
+        <select class="select" id="sort-select">
+          <option value="suggested">Suggested</option>
+          <option value="nearest">Nearest first</option>
+          <option value="cheapest">Cheapest first</option>
+          <option value="az">A–Z</option>
+        </select>
+      </div>
+      <p class="postcode-note" id="postcode-note" role="status"></p>
+
+      <div class="chips" id="category-chips" role="group" aria-label="Category"></div>
+
+      <div class="filter-row">
+        <label class="visually-hidden" for="indoor-select">Indoor or outdoor</label>
+        <select class="select" id="indoor-select">
+          <option value="any">Indoor / outdoor</option>
+          <option value="indoor">Indoor</option>
+          <option value="outdoor">Outdoor</option>
+        </select>
+        <button class="chip" id="free-toggle" data-action="toggle-free" aria-pressed="false">Free entry</button>
+        <button class="chip" id="weekend-toggle" data-action="toggle-weekend" aria-pressed="false">On this weekend</button>
+      </div>
+
+      <details class="interest-details">
+        <summary>Interests</summary>
+        <div class="chips" id="interest-chips" role="group" aria-label="Interests"></div>
+      </details>
+    </div>
+
+    <p class="results-count" id="results-count" role="status"></p>
+
+    <section id="recommended" hidden aria-label="Recommended">
+      <h2 class="section-title" id="recommended-title">Recommended</h2>
+      <div class="reco-row" id="recommended-row"></div>
+    </section>
+
+    <div class="cards" id="results"></div>
+    <p class="photo-note">Photos are decorative illustrations — not the actual venues.</p>
+  </section>
+
+  <!-- ============ SAVED ============ -->
+  <section id="view-saved" hidden aria-label="Saved">
+    <h2 class="section-title">Saved</h2>
+    <p class="empty" id="saved-empty">Nothing saved yet. Tap the heart on anything you like and it will wait for you here.</p>
+    <div class="cards" id="saved-list"></div>
+  </section>
+
+  <!-- ============ PLAN ============ -->
+  <section id="view-plan" hidden aria-label="Weekend planner">
+    <h2 class="section-title">Weekend planner</h2>
+    <p class="plan-blurb">Pick a weekend, tap <strong>+ Plan</strong> on anything, and build your itinerary. Share it with a link.</p>
+    <div class="plan-controls">
+      <label class="visually-hidden" for="plan-block-select">Choose a weekend</label>
+      <select class="select" id="plan-block-select"></select>
+      <button class="btn btn-secondary" id="copy-link-btn" data-action="copy-plan-link">Copy share link</button>
+      <button class="btn btn-secondary" id="copy-text-btn" data-action="copy-plan-text">Copy as text</button>
+    </div>
+    <div id="plan-import" class="import-banner" hidden></div>
+    <div id="plan-days"></div>
+  </section>
+
+</main>
+
+<!-- ============ SETTINGS DIALOG ============ -->
+<dialog id="settings-dialog" aria-labelledby="settings-title">
+  <form method="dialog" id="settings-form">
+    <h2 class="dialog-title" id="settings-title">Settings</h2>
+    <p class="dialog-blurb">Pick your interests and we'll tune recommendations for you. No presets — choose your own, or none at all.</p>
+    <fieldset class="interest-fieldset">
+      <legend>Your interests</legend>
+      <div class="interest-grid" id="settings-interests"></div>
+    </fieldset>
+    <p class="dialog-blurb small">Favourites, planner and settings stay on this device only. Your postcode is never stored — it's used for one session at a time.</p>
+    <p class="form-error" id="settings-error" role="alert" hidden></p>
+    <div class="dialog-actions">
+      <button class="btn btn-secondary" id="settings-reset" data-action="reset-settings" value="reset" formnovalidate>Reset</button>
+      <span class="spacer"></span>
+      <button class="btn btn-secondary" id="settings-close" value="cancel" formmethod="dialog">Close</button>
+      <button class="btn" id="settings-save" value="save">Save</button>
+    </div>
+  </form>
+</dialog>
+
+<!-- ============ PLAN DATE DIALOG ============ -->
+<dialog id="plandate-dialog" aria-labelledby="plandate-title">
+  <form method="dialog" id="plandate-form">
+    <h2 class="dialog-title" id="plandate-title">Add to plan</h2>
+    <p class="dialog-blurb" id="plandate-activity"></p>
+    <label class="field-label" for="plandate-input">Which day?</label>
+    <input class="text-input" id="plandate-input" type="date" required>
+    <p class="form-error" id="plandate-error" role="alert" hidden></p>
+    <div class="dialog-actions">
+      <button class="btn btn-secondary" id="plandate-cancel" value="cancel" formmethod="dialog">Cancel</button>
+      <button class="btn" id="plandate-save" value="add">Add</button>
+    </div>
+  </form>
+</dialog>
+
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>

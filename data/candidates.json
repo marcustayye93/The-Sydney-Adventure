@@ -1,0 +1,6 @@
+{
+  "candidates": [],
+  "meta": {
+    "note": "Discovery adapters append status:\"proposed\" records here; promotion to activities.json is by hand after verification."
+  }
+}
